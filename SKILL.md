@@ -1,5 +1,5 @@
 ---
-name: generate-coding-partner
+name: generate-gemini-codeing-partner
 description: Generate a coding partner SKILL.md file.
 ---
 
